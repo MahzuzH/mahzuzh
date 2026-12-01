@@ -70,6 +70,11 @@ Terbuka untuk proyek freelance maupun posisi full-time. Zona waktu WIB.
 <h3>GitHub activity</h3>
  
 <p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=21pm5uswe7o3aynxa2xq2ru6i&redirect=true">
+    <img alt="Spotify now playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=21pm5uswe7o3aynxa2xq2ru6i&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true&mode=light">
+  </a>
+</p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MahzuzH/MahzuzH/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MahzuzH/MahzuzH/output/github-contribution-grid-snake.svg">
