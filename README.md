@@ -9,11 +9,11 @@
   <a href="https://linkedin.com/in/mahzuz-hazman-b6951627b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:mhzhzmn@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-mhzhzmn@gmail.com-FF5C39?style=flat-square&labelColor=374151"></a>
 </p>
-### What I'm working on
+<h3>What I'm working on</h3>
  
-- IT Intern at PT. Shimada Karya Indonesia, shipping ERP modules with Laravel and MySQL Since March 2026 - Now <!-- Add the period, e.g. "since Month 2026" or "Month 2026 to Month 2026" -->
+- IT Intern at PT. Shimada Karya Indonesia, shipping ERP modules with Laravel and MySQL <!-- Add the period, e.g. "since Month 2026" or "Month 2026 to Month 2026" -->
 - Going deeper into Next.js and TypeScript
-### Shipped at Shimada
+<h3>Shipped at Shimada</h3>
  
 These are company projects, so the source is private.
  
@@ -21,7 +21,7 @@ These are company projects, so the source is private.
 - Designed an HRD module that replaced manual attendance and payroll workflows.
 <!-- Add numbers if you have them: how many people use each module, scans per day, hours of manual work saved. -->
  
-### Things I've built
+<h3>Things I've built</h3>
  
 | Project | What it does | Stack | Links |
 |---------|--------------|-------|-------|
@@ -35,7 +35,7 @@ Add a screenshot of your strongest project, for example:
 <p align="center"><img src="assets/sefya-dashboard.png" alt="Sefya Dental Studio admin dashboard" width="720"></p>
 -->
  
-### Tools I reach for
+<h3>Tools I reach for</h3>
  
 <p>
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
@@ -61,13 +61,13 @@ Currently learning:
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
 </p>
-### Open to work
+<h3>Open to work</h3>
  
 I'm available for freelance projects and full-time roles. I'm a good fit for internal tools and ERP modules, and for websites with an admin dashboard for clinics and similar organizations. I work in WIB (UTC+7), and email or LinkedIn is the quickest way to reach me.
  
 Terbuka untuk proyek freelance maupun posisi full-time. Zona waktu WIB.
  
-### GitHub activity
+<h3>GitHub activity</h3>
  
 <p align="center">
   <picture>
